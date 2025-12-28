@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>TEJAS – Fact Checker</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <!-- Animated background blobs -->
+    <div class="bg-blob blob-1"></div>
+    <div class="bg-blob blob-2"></div>
+
+    <div class="app-container">
+        <header class="header">
+            <h1 class="logo">Ai-Powered Fake News Detection Application</h1>
+            <p class="subtitle">Tejas 2k26 Project | TJ-DS-10</p>
+        </header>
+
+        <main class="main-card">
+            <textarea id="claim"
+                placeholder="Enter a statement to verify… e.g. ‘The Eiffel Tower is in Paris’"></textarea>
+
+            <button id="checkBtn" onclick="checkFact()">
+                Verify Claim
+            </button>
+
+            <div id="result"></div>
+        </main>
+
+        <footer class="footer">
+            AI-generated content. Always verify important information.
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
